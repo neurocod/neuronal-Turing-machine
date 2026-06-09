@@ -40,6 +40,10 @@ void ConsoleHippoBrain::loadSensors() {
 		printOutputEmbedding();
 		return loadSensors();
 	}
+	if (token == "stat") {
+		std::cout << printStat();
+		return loadSensors();
+	}
 
 	Neuron* nc = 0;
 	auto it = _sensors.find(token);

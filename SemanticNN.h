@@ -22,6 +22,8 @@ public:
 	Link* link(Neuron* from, Neuron* to) { return link(*from, *to); }
 
 	void writeActivationsToFile() const;
+	// Returns a human-readable summary of the network size: neuron and link counts.
+	virtual std::string printStat() const;
 	// Assigns the debug-only Neuron::_comment fields from a newline-separated file
 	// (one comment per neuron, in id order). Best-effort: a missing file or a line
 	// count that differs from the neuron count is silently tolerated.

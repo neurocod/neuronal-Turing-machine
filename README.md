@@ -18,6 +18,7 @@ cmake --build . --config Release
 >help
 Type 'quit' to quit,
 'repr' to see output embedding aimed for target nets.
+'stat' to print the neuron and link counts of the network.
 Other commands are processed by Neural Net directly:
 type chess moves in 'E2 E4' format,
 'print' to print chessboard after each move,

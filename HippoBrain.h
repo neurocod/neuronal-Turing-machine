@@ -14,6 +14,7 @@ public:
 	void inferenceCycle();
 	void inferenceStep();
 	void cycleUntillEnough();
+	std::string printStat() const override;
 protected:
 	bool _activeChanged = true;
 	PNC _askLoadSensors;

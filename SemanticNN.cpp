@@ -2,6 +2,7 @@
 #include "SemanticNN.h"
 #include <filesystem>
 #include <fstream>
+#include <sstream>
 using namespace std;
 
 SemanticNN::SemanticNN(std::initializer_list<char> types,
@@ -118,6 +119,17 @@ void SemanticNN::loadCommentsFromFile(const std::string& filepath) {
 		if (Neuron* nc = byId(id))
 			nc->_comment = std::move(unescaped);
 	}
+}
+std::string SemanticNN::printStat() const {
+	// Each link is stored once in its source's _linksOut, so summing those sizes
+	// counts every link exactly once.
+	size_t links = 0;
+	for (Neuron* nc : _neurons)
+		links += nc->_linksOut.size();
+
+	std::ostringstream oss;
+	oss << "neurons: " << _neurons.size() << ", links: " << links << '\n';
+	return oss.str();
 }
 void SemanticNN::writeActivationsToFile()const {
 	const std::string filepath = R"(c:\g\temp\neurons.bin)";

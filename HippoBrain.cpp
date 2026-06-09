@@ -1,7 +1,16 @@
 ﻿// HippoBrain.cpp : Defines the entry point for the application.
 #include "HippoBrain.h"
+#include <sstream>
 
 using Brain = HippoBrain;
+
+std::string HippoBrain::printStat() const {
+	std::ostringstream oss;
+	oss << SemanticNN::printStat();
+	oss << "hippocampus clusters: " << _nHeads.size()
+		<< ", recurrent neurons: " << _nPrev.size() << '\n';
+	return oss.str();
+}
 
 HippoBrain::HippoBrain(std::initializer_list<char> types,
 	std::initializer_list<float> thresholds,
