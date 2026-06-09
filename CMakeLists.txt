@@ -1,4 +1,5 @@
-﻿# CMakeList.txt : CMake project for HippoBrain, include source and define
+﻿cmake_minimum_required(VERSION 3.31)
+# CMakeList.txt : CMake project for HippoBrain, include source and define
 # project specific logic here.
 
 # Add source to this project's executable.
