@@ -3,7 +3,7 @@ Hippocampus model working with a semantic neural network, implementing a Turing 
 Detailed article is pending.
 
 ## Build
-To build the project, follow these steps:
+To build the project, follow these steps (build tested with the following configurations: MS Windows (Visual Studio 2022) + cmake 4.3.2, macOS (clang 16.0 + cmake 3.31)):
 
 ```
 mkdir build
