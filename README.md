@@ -1,6 +1,6 @@
 # hippocampus-Turing-machine
 Hippocampus model working with a semantic neural network, implementing a Turing machine.
-Detailed article is pending.
+Detailed article: [linkedin.com](https://www.linkedin.com/pulse/neural-turing-machine-hippocampus-inspired-internal-memory-kozachuk-ux9of/), [github (without images)](articleV4Neurons.md)
 
 ## Build
 To build the project, follow these steps (build tested with the following configurations: MS Windows (Visual Studio 2022) + cmake 4.3.2, macOS (clang 16.0 + cmake 3.31)):
